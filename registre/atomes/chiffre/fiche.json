@@ -1,0 +1,23 @@
+{
+  "nom": "Chiffre",
+  "classe": "chiffre",
+  "niveau": "atome",
+  "interactif": false,
+  "role": "Afficher une valeur nutritionnelle : calories, grammes, pourcentage.",
+  "variantes": [
+    { "nom": "Courant", "classe": "chiffre", "usage": "Dans une ligne de liste." },
+    { "nom": "Moyen", "classe": "chiffre chiffre--moyen", "usage": "Au centre de l'anneau, dans un résumé." },
+    { "nom": "Grand", "classe": "chiffre chiffre--grand", "usage": "Le chiffre principal d'un écran." },
+    { "nom": "Unité", "classe": "chiffre__unite", "usage": "L'unité qui suit le chiffre." }
+  ],
+  "etats": ["Repos"],
+  "accessibilite": [
+    "Chiffres à largeur fixe : les colonnes restent alignées.",
+    "L'unité est toujours écrite, jamais sous-entendue.",
+    "Les milliers sont séparés par une espace insécable : 1 240, pas 1240."
+  ],
+  "usage": {
+    "quand": ["Toute valeur chiffrée mise en avant."],
+    "eviter": ["Pour du texte.", "Plus d'un chiffre « grand » par écran."]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "nom": "Jauge",
+  "classe": "jauge",
+  "niveau": "atome",
+  "interactif": false,
+  "role": "Montrer l'avancement d'une valeur vers sa cible, sur une ligne.",
+  "variantes": [
+    { "nom": "Fine", "classe": "jauge", "usage": "Dans une liste, pour les macronutriments." },
+    { "nom": "Épaisse", "classe": "jauge jauge--epaisse", "usage": "Quand la jauge est l'information principale." }
+  ],
+  "etats": ["Vide", "En cours", "Pleine (100 % et au-delà)"],
+  "accessibilite": [
+    "role=\"progressbar\" avec aria-valuenow, aria-valuemin, aria-valuemax et un aria-label.",
+    "La valeur chiffrée est toujours affichée à côté : la jauge seule ne suffit pas.",
+    "Au-delà de 100 %, la jauge reste pleine et garde sa couleur : aucun rouge d'alerte.",
+    "L'animation de remplissage s'arrête si l'utilisateur réduit les animations."
+  ],
+  "usage": {
+    "quand": ["Protéines, glucides, lipides du jour.", "Toute valeur qui a une cible."],
+    "eviter": ["Sans la valeur en chiffres.", "Pour le total de calories du jour : utiliser l'anneau."]
+  },
+  "reglage": "La valeur se règle avec style=\"--jauge-valeur: 58%\"."
+}

@@ -1,0 +1,23 @@
+.liste-repas__entete {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.liste-repas__liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.liste-repas__element + .liste-repas__element {
+  border-top: var(--border-width-thin) solid var(--color-border-default);
+}
+
+.liste-repas__vide {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-4) 0;
+  text-align: center;
+}

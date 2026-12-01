@@ -1,0 +1,21 @@
+{
+  "name": "fil-da",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Garde-fou de direction artistique : tokens, grille 4 px et accessibilité vérifiés automatiquement.",
+  "type": "module",
+  "bin": {
+    "da": "tool/cli.mjs"
+  },
+  "scripts": {
+    "da": "node tool/cli.mjs",
+    "tokens": "node tool/cli.mjs tokens",
+    "build": "node tool/cli.mjs build",
+    "lint": "node tool/cli.mjs lint",
+    "check": "node tool/cli.mjs check",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "nom": "Libellé",
+  "classe": "libelle",
+  "niveau": "atome",
+  "interactif": false,
+  "role": "Nommer un champ de formulaire.",
+  "variantes": [
+    { "nom": "Par défaut", "classe": "libelle", "usage": "Au-dessus de la saisie." },
+    { "nom": "Avec aide", "classe": "libelle + libelle__aide", "usage": "Quand le format attendu doit être précisé." }
+  ],
+  "etats": ["Repos"],
+  "accessibilite": [
+    "Toujours un élément <label> relié à sa saisie par for et id.",
+    "Toujours visible : il ne disparaît pas quand on commence à taper.",
+    "L'aide fait partie du libellé, elle est donc lue avec lui."
+  ],
+  "usage": {
+    "quand": ["Au-dessus de chaque saisie."],
+    "eviter": ["Tout en capitales.", "Terminé par deux-points.", "Comme titre de section : utiliser un titre."]
+  }
+}

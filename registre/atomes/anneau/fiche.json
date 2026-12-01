@@ -1,0 +1,22 @@
+{
+  "nom": "Anneau",
+  "classe": "anneau",
+  "niveau": "atome",
+  "interactif": false,
+  "role": "Montrer d'un coup d'œil la part de l'objectif du jour déjà atteinte.",
+  "variantes": [
+    { "nom": "Standard", "classe": "anneau", "usage": "Dans une carte de résumé." },
+    { "nom": "Grand", "classe": "anneau anneau--grand", "usage": "Élément central de l'écran d'accueil." }
+  ],
+  "etats": ["Vide", "En cours", "Plein (100 % et au-delà)"],
+  "accessibilite": [
+    "role=\"img\" avec un aria-label complet, par exemple « 1 240 kilocalories sur 2 000 ».",
+    "Le chiffre est écrit au centre : l'anneau ne porte jamais l'information seul.",
+    "Au-delà de 100 %, l'anneau reste plein et garde sa couleur : aucun rouge d'alerte."
+  ],
+  "usage": {
+    "quand": ["Le total de calories du jour.", "Un seul anneau par écran."],
+    "eviter": ["Pour comparer plusieurs valeurs : utiliser des jauges.", "Sans chiffre au centre."]
+  },
+  "reglage": "La valeur se règle avec style=\"--anneau-valeur: 62%\"."
+}

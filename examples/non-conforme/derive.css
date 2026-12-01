@@ -1,0 +1,33 @@
+/* Exemple volontairement non conforme : chaque ligne déclenche une règle. */
+
+.carte {
+  padding: 13px;
+  margin-top: 16px;
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  color: white;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35);
+  transition: all 300ms ease;
+}
+
+.carte__titre {
+  color: var(--color-palette-accent-600);
+  gap: var(--space-7);
+}
+
+.bouton:focus {
+  outline: none;
+}
+
+.sans-raison {
+  /* da-ignore */
+  margin: 5px;
+}
+
+.avec-raison {
+  /* da-ignore: largeur imposée par le widget tiers */
+  width: 317px;
+}

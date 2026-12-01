@@ -1,0 +1,21 @@
+{
+  "nom": "Carte",
+  "classe": "carte",
+  "niveau": "atome",
+  "interactif": false,
+  "role": "Regrouper sur une surface claire des informations qui vont ensemble.",
+  "variantes": [
+    { "nom": "Par défaut", "classe": "carte", "usage": "Marge intérieure de 16 px." },
+    { "nom": "Aérée", "classe": "carte carte--aeree", "usage": "Marge intérieure de 24 px, pour un contenu mis en avant." }
+  ],
+  "etats": ["Repos"],
+  "accessibilite": [
+    "Une carte qui forme une section porte une balise <section> avec un titre ou un aria-label.",
+    "La carte n'est pas cliquable. Ce sont ses éléments qui le sont.",
+    "L'ombre est décorative : le filet suffit à délimiter la carte."
+  ],
+  "usage": {
+    "quand": ["Le résumé du jour.", "Une liste de repas."],
+    "eviter": ["Une carte dans une carte.", "Une carte pour un seul texte court.", "Plus de trois cartes visibles sans défilement."]
+  }
+}

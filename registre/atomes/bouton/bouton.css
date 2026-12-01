@@ -1,0 +1,71 @@
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  box-sizing: border-box;
+  min-height: var(--size-control-lg);
+  padding: 0 var(--space-5);
+  background: var(--color-accent-default);
+  color: var(--color-text-on-accent);
+  border: var(--border-width-thin) solid transparent;
+  border-radius: var(--radius-control);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-md);
+  line-height: var(--font-line-height-md);
+  font-weight: var(--font-weight-bold);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--easing-standard);
+}
+
+.bouton:hover {
+  background: var(--color-accent-hover);
+}
+
+.bouton:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-focus-ring);
+  outline-offset: var(--space-1);
+}
+
+.bouton--secondaire {
+  background: var(--color-bg-surface);
+  color: var(--color-text-accent);
+  border-color: var(--color-border-strong);
+}
+
+.bouton--discret {
+  background: transparent;
+  color: var(--color-text-accent);
+}
+
+.bouton--secondaire:hover,
+.bouton--discret:hover {
+  background: var(--color-accent-subtle);
+}
+
+.bouton--compact {
+  min-height: var(--size-target-comfortable);
+  padding: 0 var(--space-4);
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+}
+
+.bouton--bloc {
+  display: flex;
+  width: 100%;
+}
+
+.bouton:disabled,
+.bouton[aria-disabled="true"] {
+  background: var(--color-bg-subtle);
+  color: var(--color-text-muted);
+  border-color: var(--color-border-default);
+  cursor: not-allowed;
+}
+
+.bouton__icone {
+  flex: none;
+  inline-size: var(--size-icon-md);
+  block-size: var(--size-icon-md);
+}

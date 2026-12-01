@@ -1,0 +1,22 @@
+.icone {
+  flex: none;
+  display: inline-block;
+  inline-size: var(--size-icon-md);
+  block-size: var(--size-icon-md);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--border-width-thick);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: middle;
+}
+
+.icone--petite {
+  inline-size: var(--size-icon-sm);
+  block-size: var(--size-icon-sm);
+}
+
+.icone--grande {
+  inline-size: var(--size-icon-lg);
+  block-size: var(--size-icon-lg);
+}

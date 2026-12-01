@@ -1,0 +1,21 @@
+{
+  "nom": "Saisie",
+  "classe": "saisie",
+  "niveau": "atome",
+  "interactif": true,
+  "role": "Recevoir un texte ou un nombre tapé par l'utilisateur.",
+  "variantes": [
+    { "nom": "Par défaut", "classe": "saisie", "usage": "Texte, recherche, nombre." }
+  ],
+  "etats": ["Repos", "Survol", "Focus clavier", "En erreur (aria-invalid)", "Désactivée"],
+  "accessibilite": [
+    "Hauteur de 48 px et texte de 16 px, ce qui évite le zoom automatique sur iOS.",
+    "Toujours associée à un libellé visible par for et id. Le texte d'exemple ne remplace pas le libellé.",
+    "L'erreur se signale avec aria-invalid=\"true\" et un message relié par aria-describedby, jamais par la couleur seule.",
+    "Le contour garde un contraste de 3:1 avec le fond."
+  ],
+  "usage": {
+    "quand": ["Rechercher un aliment.", "Saisir une quantité ou un objectif."],
+    "eviter": ["Sans libellé.", "Pour un choix parmi quelques options : préférer des boutons de choix."]
+  }
+}

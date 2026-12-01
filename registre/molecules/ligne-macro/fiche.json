@@ -1,0 +1,22 @@
+{
+  "nom": "Ligne de macronutriment",
+  "classe": "ligne-macro",
+  "niveau": "molecule",
+  "interactif": false,
+  "compose": ["texte", "chiffre", "jauge"],
+  "role": "Un macronutriment du jour : son nom, sa quantité, sa cible et sa jauge.",
+  "variantes": [
+    { "nom": "Par défaut", "classe": "ligne-macro", "usage": "Protéines, glucides, lipides." }
+  ],
+  "etats": ["En cours", "Cible atteinte ou dépassée"],
+  "accessibilite": [
+    "La jauge est nommée par le libellé avec aria-labelledby.",
+    "aria-valuetext donne les grammes réels, plus parlants qu'un pourcentage.",
+    "La quantité et la cible sont toujours écrites en chiffres.",
+    "Cible dépassée : la jauge reste pleine, sans couleur d'alerte. Le chiffre dit le dépassement."
+  ],
+  "usage": {
+    "quand": ["Le détail nutritionnel du jour ou d'un aliment."],
+    "eviter": ["Plus de quatre lignes à la suite.", "Pour les calories totales : utiliser le résumé du jour."]
+  }
+}

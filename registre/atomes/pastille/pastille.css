@@ -1,0 +1,18 @@
+.pastille {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--space-6);
+  padding: 0 var(--space-2);
+  background: var(--color-accent-subtle);
+  color: var(--color-text-default);
+  border-radius: var(--radius-control);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-xs);
+  line-height: var(--font-line-height-xs);
+  font-weight: var(--font-weight-medium);
+}
+
+.pastille--neutre {
+  background: var(--color-bg-subtle);
+}

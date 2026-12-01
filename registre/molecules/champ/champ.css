@@ -1,0 +1,20 @@
+.champ {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.champ__message {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1);
+  margin: 0;
+  color: var(--color-text-muted);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+}
+
+.champ__message--erreur {
+  color: var(--color-text-danger);
+  font-weight: var(--font-weight-medium);
+}

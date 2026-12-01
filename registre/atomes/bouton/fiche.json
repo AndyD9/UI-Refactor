@@ -1,0 +1,26 @@
+{
+  "nom": "Bouton",
+  "classe": "bouton",
+  "niveau": "atome",
+  "interactif": true,
+  "role": "Déclencher une action.",
+  "variantes": [
+    { "nom": "Primaire", "classe": "bouton", "usage": "L'action principale de l'écran. Une seule par écran." },
+    { "nom": "Secondaire", "classe": "bouton bouton--secondaire", "usage": "Une alternative à l'action principale." },
+    { "nom": "Discret", "classe": "bouton bouton--discret", "usage": "Une action mineure, comme annuler ou voir plus." },
+    { "nom": "Compact", "classe": "bouton bouton--compact", "usage": "Dans une ligne de liste ou une barre d'outils." },
+    { "nom": "Bloc", "classe": "bouton bouton--bloc", "usage": "Pleine largeur, en bas d'un écran mobile." }
+  ],
+  "etats": ["Repos", "Survol", "Focus clavier", "Désactivé"],
+  "accessibilite": [
+    "Hauteur de 48 px, 44 px en compact : au-dessus du minimum tactile.",
+    "Toujours un élément <button>, ou <a> si l'action change de page.",
+    "Le libellé est un verbe d'action. Un bouton sans texte porte un aria-label.",
+    "L'icône est décorative : aria-hidden=\"true\".",
+    "Le focus clavier est toujours visible, avec un anneau contrasté."
+  ],
+  "usage": {
+    "quand": ["Valider, scanner, ajouter, enregistrer.", "Une seule action primaire par écran."],
+    "eviter": ["Pour naviguer dans du texte : utiliser un lien.", "Deux boutons primaires côte à côte.", "Un libellé vague comme « OK » ou « Cliquer ici »."]
+  }
+}

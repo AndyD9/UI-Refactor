@@ -1,0 +1,24 @@
+{
+  "nom": "Icône",
+  "classe": "icone",
+  "niveau": "atome",
+  "interactif": false,
+  "role": "Appuyer un libellé ou signaler une action par un pictogramme au trait.",
+  "variantes": [
+    { "nom": "Moyenne", "classe": "icone", "usage": "20 px, dans un bouton ou une ligne." },
+    { "nom": "Petite", "classe": "icone icone--petite", "usage": "16 px, à côté d'un texte de 14 px." },
+    { "nom": "Grande", "classe": "icone icone--grande", "usage": "24 px, pour une action isolée." }
+  ],
+  "etats": ["Repos"],
+  "accessibilite": [
+    "Décorative à côté d'un texte : aria-hidden=\"true\".",
+    "Seule porteuse du sens : role=\"img\" et aria-label.",
+    "Elle prend la couleur du texte voisin, donc son contraste.",
+    "Une icône seule dans un bouton ne dispense pas du aria-label sur le bouton."
+  ],
+  "usage": {
+    "quand": ["Renforcer un libellé d'action.", "Signaler une erreur à côté de son message."],
+    "eviter": ["Un emoji à la place d'une icône.", "Une icône pleine ou en couleur.", "Une icône sans texte pour une action peu courante."]
+  },
+  "reglage": "Dessin sur une grille de 24, trait de 2, bouts et angles ronds, sans remplissage. Jeu actuel : scanner, ajouter, rechercher, ouvrir, fait, attention. Toute nouvelle icône suit ces règles."
+}

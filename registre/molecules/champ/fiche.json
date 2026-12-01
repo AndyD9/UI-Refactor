@@ -1,0 +1,23 @@
+{
+  "nom": "Champ",
+  "classe": "champ",
+  "niveau": "molecule",
+  "interactif": false,
+  "compose": ["libelle", "saisie", "icone"],
+  "role": "Un champ de formulaire complet : son libellé, sa saisie et son message.",
+  "variantes": [
+    { "nom": "Avec aide", "classe": "champ + champ__message", "usage": "Un conseil sous la saisie." },
+    { "nom": "En erreur", "classe": "champ + champ__message--erreur", "usage": "Le message dit quoi corriger, avec un exemple." }
+  ],
+  "etats": ["Repos", "En erreur"],
+  "accessibilite": [
+    "Le libellé est relié à la saisie par for et id.",
+    "Le message est relié à la saisie par aria-describedby : il est lu avec le champ.",
+    "L'erreur combine trois signaux : aria-invalid, une icône et un texte. Jamais la couleur seule.",
+    "Le message d'erreur dit comment corriger, pas seulement que c'est faux."
+  ],
+  "usage": {
+    "quand": ["Toute saisie dans un formulaire.", "Réglage de l'objectif, quantité d'un aliment."],
+    "eviter": ["Une saisie seule, sans libellé.", "Un message d'erreur accusateur ou vague, comme « Valeur invalide »."]
+  }
+}

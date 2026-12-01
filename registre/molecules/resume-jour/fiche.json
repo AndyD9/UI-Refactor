@@ -1,0 +1,22 @@
+{
+  "nom": "Résumé du jour",
+  "classe": "resume-jour",
+  "niveau": "molecule",
+  "interactif": false,
+  "compose": ["anneau", "chiffre", "texte"],
+  "role": "L'état de la journée en un regard : calories consommées et calories restantes.",
+  "variantes": [
+    { "nom": "En cours", "classe": "resume-jour", "usage": "Affiche ce qu'il reste." },
+    { "nom": "Objectif dépassé", "classe": "resume-jour", "usage": "Même apparence. Le texte dit le dépassement, sans jugement." }
+  ],
+  "etats": ["En cours", "Objectif atteint", "Objectif dépassé"],
+  "accessibilite": [
+    "L'anneau porte un aria-label complet ; le texte à côté dit la même chose autrement.",
+    "Le dépassement s'exprime par le texte, jamais par une couleur d'alerte.",
+    "Formulation neutre : « au-delà de votre objectif », pas « excès » ni « écart »."
+  ],
+  "usage": {
+    "quand": ["En tête de l'écran du jour.", "Une seule fois par écran."],
+    "eviter": ["Dans une liste, répété par repas.", "Avec un message culpabilisant."]
+  }
+}

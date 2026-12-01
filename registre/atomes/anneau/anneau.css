@@ -1,0 +1,29 @@
+.anneau {
+  --anneau-valeur: 0%;
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: calc(var(--space-6) * 5);
+  aspect-ratio: 1;
+  border-radius: var(--radius-full);
+  background: conic-gradient(var(--color-accent-default) var(--anneau-valeur), var(--color-bg-subtle) 0);
+}
+
+.anneau--grand {
+  inline-size: calc(var(--space-6) * 8);
+}
+
+.anneau__centre {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  inline-size: calc(100% - var(--space-5));
+  aspect-ratio: 1;
+  background: var(--color-bg-surface);
+  border-radius: var(--radius-full);
+  text-align: center;
+}
+
+.anneau--grand .anneau__centre {
+  inline-size: calc(100% - var(--space-8));
+}

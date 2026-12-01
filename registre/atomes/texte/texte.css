@@ -1,0 +1,23 @@
+.texte {
+  margin: 0;
+  color: var(--color-text-default);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-md);
+  line-height: var(--font-line-height-md);
+  font-weight: var(--font-weight-regular);
+}
+
+.texte--secondaire {
+  color: var(--color-text-muted);
+}
+
+.texte--petit {
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+}
+
+.texte--legende {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  line-height: var(--font-line-height-xs);
+}

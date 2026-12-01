@@ -1,0 +1,128 @@
+{
+  "da": {
+    "statut": "validee",
+    "choix": "marche",
+    "date": "2026-11-26",
+    "nom": "Marché",
+    "polices": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+  },
+  "designSystem": {
+    "statut": "valide",
+    "composants": {
+      "anneau": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "c78bfa2c33748575",
+        "date": "2026-12-01"
+      },
+      "bouton": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "942f68c071ea134c",
+        "date": "2026-12-01"
+      },
+      "carte": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "7b8aeb72d2d50602",
+        "date": "2026-12-01"
+      },
+      "chiffre": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "3f0d68e62ace27f6",
+        "date": "2026-12-01"
+      },
+      "icone": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "93de9631371fc71f",
+        "date": "2026-12-01"
+      },
+      "jauge": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "dab2b00265540428",
+        "date": "2026-12-01"
+      },
+      "libelle": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "e89296262a7ffda2",
+        "date": "2026-12-01"
+      },
+      "pastille": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "c9d4ce97fc86c66f",
+        "date": "2026-12-01"
+      },
+      "saisie": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "347a92c076359fd3",
+        "date": "2026-12-01"
+      },
+      "texte": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "79dcb1a3e52199f3",
+        "date": "2026-12-01"
+      },
+      "titre": {
+        "statut": "valide",
+        "niveau": "atomes",
+        "empreinte": "98c8ab65bf97e56d",
+        "date": "2026-12-01"
+      },
+      "champ": {
+        "statut": "valide",
+        "niveau": "molecules",
+        "empreinte": "a2821f342eec8690",
+        "date": "2026-12-01"
+      },
+      "ligne-macro": {
+        "statut": "valide",
+        "niveau": "molecules",
+        "empreinte": "f94101e5ba3b9d81",
+        "date": "2026-12-01"
+      },
+      "ligne-repas": {
+        "statut": "valide",
+        "niveau": "molecules",
+        "empreinte": "8fda9213edee7894",
+        "date": "2026-12-01"
+      },
+      "resume-jour": {
+        "statut": "valide",
+        "niveau": "molecules",
+        "empreinte": "e9cbd7f4889d59fe",
+        "date": "2026-12-01"
+      },
+      "barre-actions": {
+        "statut": "valide",
+        "niveau": "organismes",
+        "empreinte": "346120b0924f3845",
+        "date": "2026-12-01"
+      },
+      "carte-jour": {
+        "statut": "valide",
+        "niveau": "organismes",
+        "empreinte": "d7ab98fbe4189394",
+        "date": "2026-12-01"
+      },
+      "liste-repas": {
+        "statut": "valide",
+        "niveau": "organismes",
+        "empreinte": "c48c931ec716b18b",
+        "date": "2026-12-01"
+      },
+      "ecran-jour": {
+        "statut": "valide",
+        "niveau": "ecrans",
+        "empreinte": "1d9b69118efa23c3",
+        "date": "2026-12-01"
+      }
+    }
+  }
+}

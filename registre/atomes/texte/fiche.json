@@ -1,0 +1,23 @@
+{
+  "nom": "Texte",
+  "classe": "texte",
+  "niveau": "atome",
+  "interactif": false,
+  "role": "Tout le texte courant de l'interface.",
+  "variantes": [
+    { "nom": "Courant", "classe": "texte", "usage": "Le texte par défaut, en 16 px." },
+    { "nom": "Secondaire", "classe": "texte texte--secondaire", "usage": "Une précision moins importante." },
+    { "nom": "Petit", "classe": "texte texte--petit", "usage": "Un détail dans une liste, en 14 px." },
+    { "nom": "Légende", "classe": "texte texte--legende", "usage": "Une unité ou une mention courte, en 12 px." }
+  ],
+  "etats": ["Repos"],
+  "accessibilite": [
+    "Tailles en rem : le texte suit le réglage de taille de l'utilisateur.",
+    "Contraste d'au moins 4,5:1, y compris en secondaire.",
+    "La légende de 12 px est réservée aux mentions de quelques mots."
+  ],
+  "usage": {
+    "quand": ["Descriptions, détails, messages."],
+    "eviter": ["La légende pour une phrase entière.", "Du texte justifié ou centré sur plusieurs lignes."]
+  }
+}

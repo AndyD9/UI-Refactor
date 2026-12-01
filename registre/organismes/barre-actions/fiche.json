@@ -1,0 +1,23 @@
+{
+  "nom": "Barre d'actions",
+  "classe": "barre-actions",
+  "niveau": "organisme",
+  "interactif": false,
+  "compose": ["bouton", "icone"],
+  "role": "Les actions principales de l'écran, à portée de pouce en bas.",
+  "variantes": [
+    { "nom": "Par défaut", "classe": "barre-actions", "usage": "En fin de contenu." },
+    { "nom": "Fixe", "classe": "barre-actions barre-actions--fixe", "usage": "Reste visible en bas de l'écran pendant le défilement." }
+  ],
+  "etats": ["Repos"],
+  "accessibilite": [
+    "Les boutons font 48 px de haut et toute la largeur : faciles à atteindre d'une main.",
+    "La marge basse respecte la zone de sécurité des téléphones sans bouton physique.",
+    "L'ordre de lecture suit l'ordre visuel : l'action principale d'abord.",
+    "En version fixe, le contenu de l'écran garde une marge basse pour ne pas être masqué."
+  ],
+  "usage": {
+    "quand": ["Une action principale et au plus une secondaire."],
+    "eviter": ["Plus de deux boutons.", "Deux boutons primaires.", "Une action destructrice."]
+  }
+}

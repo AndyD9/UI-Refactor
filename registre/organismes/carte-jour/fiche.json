@@ -1,0 +1,21 @@
+{
+  "nom": "Carte du jour",
+  "classe": "carte-jour",
+  "niveau": "organisme",
+  "interactif": false,
+  "compose": ["carte", "resume-jour", "ligne-macro"],
+  "role": "Tout l'état nutritionnel de la journée : calories et macronutriments.",
+  "variantes": [
+    { "nom": "Par défaut", "classe": "carte carte-jour", "usage": "Le résumé suivi de trois lignes de macronutriments." }
+  ],
+  "etats": ["Journée vide", "En cours", "Objectif dépassé"],
+  "accessibilite": [
+    "Une <section> nommée par aria-label.",
+    "Les macronutriments forment une liste <ul> : un lecteur d'écran annonce leur nombre.",
+    "Chaque jauge est nommée par son libellé, avec un identifiant unique sur la page."
+  ],
+  "usage": {
+    "quand": ["En haut de l'écran du jour.", "Une seule fois par écran."],
+    "eviter": ["Plus de quatre macronutriments.", "Y ajouter des actions : elles vont dans la barre d'actions."]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "marche",
+  "nom": "Marché",
+  "intention": "Chaleureux et gourmand, comme un carnet de recettes : on parle de nourriture avant de parler de chiffres.",
+  "principes": [
+    "Fonds crème et surfaces claires, jamais de blanc pur ni de gris froid.",
+    "Titres et chiffres en serif (Fraunces), texte courant en sans-serif lisible.",
+    "Un seul accent, le vert potager, réservé à l'action principale et à la progression.",
+    "Coins doux et ombres légères : l'interface se fait oublier derrière l'aliment."
+  ],
+  "interdits": [
+    "Rouge d'alerte quand l'objectif est dépassé.",
+    "Dégradés, effets de verre, emojis en guise d'icônes.",
+    "Vocabulaire de performance : « brûler », « tricher », « écart »."
+  ],
+  "polices": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Source+Sans+3:wght@400;500;600;700&display=swap",
+  "tokens": {
+    "primitives": {
+      "color": {
+        "palette": {
+          "neutral": {
+            "0": { "$value": "#fffdf8" },
+            "50": { "$value": "#faf5ea" },
+            "100": { "$value": "#f2ebdb" },
+            "200": { "$value": "#e5dcc8" },
+            "300": { "$value": "#cfc4ab" },
+            "400": { "$value": "#a69b84" },
+            "500": { "$value": "#7a705c" },
+            "600": { "$value": "#5c5444" },
+            "700": { "$value": "#433d31" },
+            "800": { "$value": "#2c2820" },
+            "900": { "$value": "#1d1a14" },
+            "950": { "$value": "#13110d" }
+          },
+          "accent": {
+            "50": { "$value": "#edf5ec" },
+            "100": { "$value": "#d7e8d5" },
+            "300": { "$value": "#8fc08c" },
+            "400": { "$value": "#6aa868" },
+            "600": { "$value": "#2f6b35" },
+            "700": { "$value": "#24542a" },
+            "800": { "$value": "#1c4021" }
+          }
+        }
+      },
+      "radius": {
+        "md": { "$value": "12px" },
+        "lg": { "$value": "20px" }
+      },
+      "font": {
+        "family": {
+          "sans": { "$value": ["Source Sans 3", "system-ui", "sans-serif"] },
+          "display": { "$value": ["Fraunces", "Georgia", "serif"] },
+          "numeric": { "$value": ["Fraunces", "Georgia", "serif"] }
+        },
+        "weight": {
+          "heading": { "$value": 600 }
+        }
+      },
+      "shadow": {
+        "sm": { "$value": { "offsetX": "0px", "offsetY": "1px", "blur": "4px", "spread": "0px", "color": "#433d311f" } },
+        "md": { "$value": { "offsetX": "0px", "offsetY": "8px", "blur": "24px", "spread": "0px", "color": "#433d3129" } }
+      }
+    },
+    "semantic": {
+      "color": {
+        "bg": {
+          "default": { "$value": "{color.palette.neutral.50}", "$extensions": { "da.modes": { "dark": "{color.palette.neutral.950}" } } },
+          "subtle": { "$value": "{color.palette.neutral.100}", "$extensions": { "da.modes": { "dark": "{color.palette.neutral.900}" } } }
+        }
+      }
+    }
+  }
+}

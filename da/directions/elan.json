@@ -1,0 +1,78 @@
+{
+  "slug": "elan",
+  "nom": "Élan",
+  "intention": "Énergique et encourageant, comme un coach bienveillant : on montre la progression avant le détail.",
+  "principes": [
+    "Fond bleuté très clair, texte bleu nuit, un accent framboise franc.",
+    "Formes pleines et rondes : boutons en pilule, cartes aux grands rayons, sans filets.",
+    "Titres et chiffres en géométrique gras (Outfit), très grands pour le total du jour.",
+    "L'anneau de progression est l'élément central de chaque écran."
+  ],
+  "interdits": [
+    "Violet et dégradés néon.",
+    "Médailles, flammes et séries qui culpabilisent quand on les rompt.",
+    "Plus d'une couleur vive par écran."
+  ],
+  "polices": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@500;600;700;800&display=swap",
+  "tokens": {
+    "primitives": {
+      "color": {
+        "palette": {
+          "neutral": {
+            "0": { "$value": "#ffffff" },
+            "50": { "$value": "#f4f6fb" },
+            "100": { "$value": "#e9edf5" },
+            "200": { "$value": "#d8deea" },
+            "300": { "$value": "#bcc5d6" },
+            "400": { "$value": "#8f9bb3" },
+            "500": { "$value": "#65718a" },
+            "600": { "$value": "#4a556d" },
+            "700": { "$value": "#343d52" },
+            "800": { "$value": "#20283a" },
+            "900": { "$value": "#131a2a" },
+            "950": { "$value": "#0a0f1c" }
+          },
+          "accent": {
+            "50": { "$value": "#fff0f5" },
+            "100": { "$value": "#ffdbe7" },
+            "300": { "$value": "#ff9dbd" },
+            "400": { "$value": "#ff7aa5" },
+            "600": { "$value": "#c8235f" },
+            "700": { "$value": "#a31a4c" },
+            "800": { "$value": "#7a143a" }
+          }
+        }
+      },
+      "radius": {
+        "sm": { "$value": "8px" },
+        "md": { "$value": "16px" },
+        "lg": { "$value": "24px" },
+        "control": { "$value": "{radius.full}" }
+      },
+      "font": {
+        "family": {
+          "sans": { "$value": ["DM Sans", "system-ui", "sans-serif"] },
+          "display": { "$value": ["Outfit", "system-ui", "sans-serif"] },
+          "numeric": { "$value": ["Outfit", "system-ui", "sans-serif"] }
+        },
+        "weight": {
+          "heading": { "$value": 800 }
+        }
+      },
+      "shadow": {
+        "sm": { "$value": { "offsetX": "0px", "offsetY": "4px", "blur": "16px", "spread": "0px", "color": "#131a2a14" } }
+      }
+    },
+    "semantic": {
+      "color": {
+        "bg": {
+          "default": { "$value": "{color.palette.neutral.50}", "$extensions": { "da.modes": { "dark": "{color.palette.neutral.950}" } } },
+          "subtle": { "$value": "{color.palette.neutral.100}", "$extensions": { "da.modes": { "dark": "{color.palette.neutral.900}" } } }
+        },
+        "border": {
+          "default": { "$value": "{color.palette.neutral.0}", "$extensions": { "da.modes": { "dark": "{color.palette.neutral.800}" } } }
+        }
+      }
+    }
+  }
+}

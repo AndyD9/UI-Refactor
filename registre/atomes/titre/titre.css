@@ -1,0 +1,18 @@
+.titre {
+  margin: 0;
+  color: var(--color-text-default);
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-xl);
+  line-height: var(--font-line-height-xl);
+  font-weight: var(--font-weight-heading);
+}
+
+.titre--page {
+  font-size: var(--font-size-2xl);
+  line-height: var(--font-line-height-2xl);
+}
+
+.titre--section {
+  font-size: var(--font-size-lg);
+  line-height: var(--font-line-height-lg);
+}

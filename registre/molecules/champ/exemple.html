@@ -1,0 +1,13 @@
+<div class="champ">
+  <label class="libelle" for="champ-quantite">Quantité <span class="libelle__aide">En grammes</span></label>
+  <input class="saisie" id="champ-quantite" type="text" inputmode="numeric" value="150" aria-describedby="champ-quantite-message" />
+  <p class="champ__message" id="champ-quantite-message">Le poids est indiqué sur l'emballage.</p>
+</div>
+<div class="champ">
+  <label class="libelle" for="champ-objectif">Objectif du jour <span class="libelle__aide">En kilocalories</span></label>
+  <input class="saisie" id="champ-objectif" type="text" inputmode="numeric" value="deux mille" aria-invalid="true" aria-describedby="champ-objectif-message" />
+  <p class="champ__message champ__message--erreur" id="champ-objectif-message">
+    <svg class="icone icone--petite" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 8v4.5M12 16h.01" /></svg>
+    Saisissez un nombre, par exemple 2&nbsp;000.
+  </p>
+</div>

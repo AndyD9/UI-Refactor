@@ -1,0 +1,87 @@
+{
+  "slug": "etiquette",
+  "nom": "Étiquette",
+  "intention": "Factuel et précis, inspiré des tableaux nutritionnels au dos des emballages : le chiffre est le héros.",
+  "principes": [
+    "Noir sur blanc, filets épais, angles droits : la structure d'une étiquette nutritionnelle.",
+    "Chiffres en police à chasse fixe, alignés en colonnes, lisibles d'un coup d'œil.",
+    "L'action principale est en noir plein ; le jaune signal ne sert qu'à surligner.",
+    "Aucune ombre, aucune décoration : la hiérarchie vient des filets et des graisses."
+  ],
+  "interdits": [
+    "Coins arrondis, ombres portées, dégradés.",
+    "Couleur utilisée comme décor plutôt que comme signal.",
+    "Illustrations et pictogrammes superflus."
+  ],
+  "polices": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap",
+  "tokens": {
+    "primitives": {
+      "color": {
+        "palette": {
+          "neutral": {
+            "0": { "$value": "#ffffff" },
+            "50": { "$value": "#f5f5f4" },
+            "100": { "$value": "#ebebe9" },
+            "200": { "$value": "#d9d9d6" },
+            "300": { "$value": "#bdbdb9" },
+            "400": { "$value": "#969692" },
+            "500": { "$value": "#6e6e6a" },
+            "600": { "$value": "#52524f" },
+            "700": { "$value": "#3a3a38" },
+            "800": { "$value": "#242423" },
+            "900": { "$value": "#111110" },
+            "950": { "$value": "#080808" }
+          },
+          "accent": {
+            "50": { "$value": "#fff9d6" },
+            "100": { "$value": "#fff0a3" },
+            "300": { "$value": "#ffe04d" },
+            "400": { "$value": "#ffd60a" },
+            "600": { "$value": "#a38800" },
+            "700": { "$value": "#6b5900" },
+            "800": { "$value": "#4a3f00" }
+          }
+        }
+      },
+      "radius": {
+        "sm": { "$value": "0px" },
+        "md": { "$value": "0px" },
+        "lg": { "$value": "0px" }
+      },
+      "border": {
+        "width": {
+          "thin": { "$value": "2px" },
+          "thick": { "$value": "4px" }
+        }
+      },
+      "font": {
+        "family": {
+          "sans": { "$value": ["IBM Plex Sans", "system-ui", "sans-serif"] },
+          "display": { "$value": ["IBM Plex Sans", "system-ui", "sans-serif"] },
+          "numeric": { "$value": ["IBM Plex Mono", "ui-monospace", "monospace"] }
+        }
+      },
+      "shadow": {
+        "surface": { "$value": { "offsetX": "0px", "offsetY": "0px", "blur": "0px", "spread": "0px", "color": "#00000000" } }
+      }
+    },
+    "semantic": {
+      "color": {
+        "text": {
+          "accent": { "$value": "{color.palette.neutral.900}", "$extensions": { "da.modes": { "dark": "{color.palette.neutral.50}" } } }
+        },
+        "border": {
+          "default": { "$value": "{color.palette.neutral.900}", "$extensions": { "da.modes": { "dark": "{color.palette.neutral.200}" } } }
+        },
+        "accent": {
+          "default": { "$value": "{color.palette.neutral.900}", "$extensions": { "da.modes": { "dark": "{color.palette.neutral.50}" } } },
+          "hover": { "$value": "{color.palette.neutral.700}", "$extensions": { "da.modes": { "dark": "{color.palette.neutral.200}" } } },
+          "subtle": { "$value": "{color.palette.accent.300}", "$extensions": { "da.modes": { "dark": "{color.palette.accent.800}" } } }
+        },
+        "focus": {
+          "ring": { "$value": "{color.palette.neutral.900}", "$extensions": { "da.modes": { "dark": "{color.palette.accent.400}" } } }
+        }
+      }
+    }
+  }
+}

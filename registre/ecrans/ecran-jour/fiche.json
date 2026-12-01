@@ -1,0 +1,22 @@
+{
+  "nom": "Écran du jour",
+  "classe": "ecran-jour",
+  "niveau": "ecran",
+  "interactif": false,
+  "compose": ["titre", "texte", "carte-jour", "liste-repas", "barre-actions"],
+  "role": "L'écran d'accueil : où en est la journée, ce qui a été mangé, et comment ajouter un aliment.",
+  "variantes": [
+    { "nom": "Par défaut", "classe": "ecran-jour", "usage": "En-tête, contenu défilant, barre d'actions fixe." }
+  ],
+  "etats": ["Journée vide", "En cours", "Objectif dépassé"],
+  "accessibilite": [
+    "Un seul <h1>, le nom de l'écran. Les sections suivent en <h2>.",
+    "Le contenu principal est dans <main>.",
+    "L'ordre de lecture va du résumé aux repas puis aux actions.",
+    "L'écran ne fait que placer des organismes : il ne définit ni couleur ni typographie propres."
+  ],
+  "usage": {
+    "quand": ["À l'ouverture de l'application."],
+    "eviter": ["Ajouter un élément qui n'est pas un organisme du registre.", "Plus d'une barre d'actions."]
+  }
+}

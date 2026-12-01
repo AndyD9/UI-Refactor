@@ -1,0 +1,23 @@
+{
+  "nom": "Ligne de repas",
+  "classe": "ligne-repas",
+  "niveau": "molecule",
+  "interactif": true,
+  "compose": ["texte", "pastille", "chiffre", "icone"],
+  "role": "Un aliment consommé : son nom, son repas, son origine et ses calories.",
+  "variantes": [
+    { "nom": "Lecture", "classe": "ligne-repas", "usage": "Dans un récapitulatif non modifiable." },
+    { "nom": "Cliquable", "classe": "ligne-repas ligne-repas--cliquable", "usage": "Ouvre le détail de l'aliment. Sur un <button> ou un <a>." }
+  ],
+  "etats": ["Repos", "Survol", "Focus clavier"],
+  "accessibilite": [
+    "Hauteur d'au moins 48 px : toute la ligne est la cible tactile.",
+    "La version cliquable est un <button> ou un <a>, jamais un <div>.",
+    "Le chevron est décoratif : aria-hidden=\"true\".",
+    "Les calories gardent leur unité, lue avec le chiffre."
+  ],
+  "usage": {
+    "quand": ["Le journal du jour.", "Les résultats d'une recherche d'aliment."],
+    "eviter": ["Plus d'une pastille par ligne.", "Un nom d'aliment sur plus de deux lignes.", "Des séparateurs dans la ligne : ils appartiennent à la liste."]
+  }
+}

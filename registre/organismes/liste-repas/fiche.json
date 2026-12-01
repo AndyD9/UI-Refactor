@@ -1,0 +1,23 @@
+{
+  "nom": "Liste des repas",
+  "classe": "liste-repas",
+  "niveau": "organisme",
+  "interactif": false,
+  "compose": ["carte", "titre", "chiffre", "texte", "ligne-repas"],
+  "role": "Le journal du jour : chaque aliment consommé, et le total.",
+  "variantes": [
+    { "nom": "Remplie", "classe": "carte liste-repas", "usage": "Une ligne par aliment, séparées par un filet." },
+    { "nom": "Vide", "classe": "carte liste-repas + liste-repas__vide", "usage": "Dit quoi faire pour commencer, sans illustration." }
+  ],
+  "etats": ["Vide", "Remplie"],
+  "accessibilite": [
+    "Une <section> nommée par son titre avec aria-labelledby.",
+    "Les aliments forment une liste <ul>, chaque ligne cliquable est un <button> dans un <li>.",
+    "L'état vide explique la prochaine action en une phrase.",
+    "Les filets séparent les lignes sans porter d'information."
+  ],
+  "usage": {
+    "quand": ["Sous la carte du jour.", "Dans l'historique d'une journée passée."],
+    "eviter": ["Plus de deux niveaux de regroupement.", "Un état vide avec une illustration ou un ton enjoué forcé."]
+  }
+}

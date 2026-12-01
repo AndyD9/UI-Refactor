@@ -1,0 +1,155 @@
+{
+  "$description": "Tokens sémantiques : le rôle d'une couleur, pas sa teinte. Ce sont les seules couleurs utilisables dans les composants. La valeur sombre est dans $extensions[\"da.modes\"].dark.",
+  "color": {
+    "$type": "color",
+    "bg": {
+      "default": {
+        "$value": "{color.palette.neutral.50}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.neutral.950}"
+          }
+        }
+      },
+      "subtle": {
+        "$value": "{color.palette.neutral.100}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.neutral.900}"
+          }
+        }
+      },
+      "surface": {
+        "$value": "{color.palette.neutral.0}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.neutral.800}"
+          }
+        }
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.palette.neutral.900}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.neutral.50}"
+          }
+        }
+      },
+      "muted": {
+        "$value": "{color.palette.neutral.600}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.neutral.400}"
+          }
+        }
+      },
+      "accent": {
+        "$value": "{color.palette.accent.600}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.accent.300}"
+          }
+        }
+      },
+      "onAccent": {
+        "$value": "{color.palette.neutral.0}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.neutral.950}"
+          }
+        }
+      },
+      "danger": {
+        "$value": "{color.palette.danger.700}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.danger.400}"
+          }
+        }
+      },
+      "success": {
+        "$value": "{color.palette.success.700}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.success.400}"
+          }
+        }
+      },
+      "warning": {
+        "$value": "{color.palette.warning.700}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.warning.400}"
+          }
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "$description": "Séparateur décoratif. Ne suffit pas à délimiter un champ ou un bouton.",
+        "$value": "{color.palette.neutral.200}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.neutral.700}"
+          }
+        }
+      },
+      "strong": {
+        "$description": "Contour d'un élément interactif (champ, case à cocher) : contraste 3:1 garanti.",
+        "$value": "{color.palette.neutral.500}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.neutral.400}"
+          }
+        }
+      },
+      "danger": {
+        "$description": "Contour d'un champ en erreur.",
+        "$value": "{color.palette.danger.700}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.danger.400}"
+          }
+        }
+      }
+    },
+    "accent": {
+      "default": {
+        "$value": "{color.palette.accent.600}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.accent.400}"
+          }
+        }
+      },
+      "hover": {
+        "$value": "{color.palette.accent.700}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.accent.300}"
+          }
+        }
+      },
+      "subtle": {
+        "$value": "{color.palette.accent.50}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.accent.800}"
+          }
+        }
+      }
+    },
+    "focus": {
+      "ring": {
+        "$value": "{color.palette.accent.600}",
+        "$extensions": {
+          "da.modes": {
+            "dark": "{color.palette.accent.300}"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "nom": "Titre",
+  "classe": "titre",
+  "niveau": "atome",
+  "interactif": false,
+  "role": "Nommer un écran, une section ou une carte.",
+  "variantes": [
+    { "nom": "Page", "classe": "titre titre--page", "usage": "Le titre de l'écran. Un seul par écran." },
+    { "nom": "Par défaut", "classe": "titre", "usage": "Un bloc important de l'écran." },
+    { "nom": "Section", "classe": "titre titre--section", "usage": "Une carte ou une sous-partie." }
+  ],
+  "etats": ["Repos"],
+  "accessibilite": [
+    "La classe règle l'apparence, la balise règle le niveau : h1, h2, h3 se suivent sans saut.",
+    "Un seul h1 par écran.",
+    "Jamais tout en capitales."
+  ],
+  "usage": {
+    "quand": ["En tête d'écran, de section, de carte."],
+    "eviter": ["Pour mettre en valeur une phrase dans un paragraphe.", "Avec un point final."]
+  }
+}

@@ -1,0 +1,11 @@
+.resume-jour {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.resume-jour__texte {
+  display: grid;
+  gap: var(--space-1);
+  min-inline-size: 0;
+}

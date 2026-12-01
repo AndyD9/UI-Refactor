@@ -1,0 +1,14 @@
+.libelle {
+  display: block;
+  color: var(--color-text-default);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.libelle__aide {
+  display: block;
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-regular);
+}

@@ -1,0 +1,21 @@
+{
+  "nom": "Pastille",
+  "classe": "pastille",
+  "niveau": "atome",
+  "interactif": false,
+  "role": "Signaler un statut ou une origine en un ou deux mots.",
+  "variantes": [
+    { "nom": "Accent", "classe": "pastille", "usage": "Une information positive ou mise en avant, comme « Scanné »." },
+    { "nom": "Neutre", "classe": "pastille pastille--neutre", "usage": "Une information secondaire, comme « Saisi à la main »." }
+  ],
+  "etats": ["Repos"],
+  "accessibilite": [
+    "Le sens est porté par le texte, jamais par la couleur seule.",
+    "Non cliquable. Si elle doit l'être, c'est un bouton.",
+    "Texte de 12 px avec un contraste d'au moins 4,5:1."
+  ],
+  "usage": {
+    "quand": ["Indiquer comment un aliment a été ajouté.", "Marquer un repas ou une catégorie."],
+    "eviter": ["Plus de deux mots.", "Pour signaler un dépassement d'objectif en rouge.", "Plus de deux pastilles sur une même ligne."]
+  }
+}

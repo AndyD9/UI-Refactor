@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(node tool/cli.mjs valider-da *)",
+      "Bash(node tool/cli.mjs valider-composant *)",
+      "Bash(npm run da -- valider-da *)",
+      "Bash(npm run da -- valider-composant *)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/tool/hook.mjs\"",
+            "timeout": 30,
+            "statusMessage": "Contrôle de la DA…"
+          }
+        ]
+      }
+    ]
+  }
+}
